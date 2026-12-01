@@ -608,14 +608,14 @@
       "faqs": [
         {
           "question": "Can illegal-construction exposure affect the buyer in Greece?",
-          "answer": "Unresolved unauthorised works and their associated compliance, cost and transferability exposure can remain attached to the property and affect the buyer after acquisition. The exact liability, available remedy and disclosure consequences depend on the property, transaction documents and current law. A licensed Greek engineer and the buyer’s lawyer should verify them before signing."
+          "answer": "Unresolved unauthorized works and their associated compliance, cost and transferability exposure can remain attached to the property and affect the buyer after acquisition. The exact liability, available remedy and disclosure consequences depend on the property, transaction documents and current law. A licensed Greek engineer and the buyer’s lawyer should verify them before signing."
         },
         {
           "question": "What are the fines for illegal constructions in Greece?",
-          "answer": "Depending on the infringement, location, use, age, size and statutory coefficients, regularisation exposure can range from a few hundred euros to roughly €2,000 per affected square metre on an indicative equivalent basis, and total liabilities can reach tens or hundreds of thousands of euros. This is not a universal tariff: a licensed Greek engineer must calculate the property-specific fine, reductions or surcharges, eligibility and any remedial or demolition exposure. Category 5 is a planning classification, not a synonym for coastal construction."
+          "answer": "Depending on the infringement, location, use, age, size and statutory coefficients, regularization exposure can range from a few hundred euros to roughly €2,000 per affected square meter on an indicative equivalent basis, and total liabilities can reach tens or hundreds of thousands of euros. This is not a universal tariff: a licensed Greek engineer must calculate the property-specific fine, reductions or surcharges, eligibility and any remedial or demolition exposure. Category 5 is a planning classification, not a synonym for coastal construction."
         },
         {
-          "question": "What is the deadline to regularise illegal constructions in Greece?",
+          "question": "What is the deadline to regularize illegal constructions in Greece?",
           "answer": "Article 43(4) of Law 5270/2026 extended the declaration deadline to 31 March 2028 for eligible pre-28 July 2011 Category 1–4 infringements under Law 5306/2026 (formerly Law 4495/2017). Eligibility, statutory exclusions and any later legislative change must be checked for the specific property; the deadline does not automatically eliminate every possible remedy or make every violation eligible."
         },
         {
